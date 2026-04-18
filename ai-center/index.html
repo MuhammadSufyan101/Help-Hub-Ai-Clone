@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>AI Center · HelpHub AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/theme.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="nav-slot"></div>
+<main class="container section">
+  <section class="card-dark hero">
+    <span class="eyebrow">AI CENTER</span>
+    <h1 class="display" style="color:#fff;margin-top:14px">See what the platform intelligence is noticing.</h1>
+    <p style="color:rgba(255,255,255,.72);margin-top:12px">AI-like insights summarize demand trends, helper readiness, urgency signals, and request recommendations.</p>
+  </section>
+  <div class="grid three" style="margin-top:24px">
+    <div class="stat"><div class="label">Trend pulse</div><div class="num" id="trend">—</div><div class="desc">Most common support area based on active community requests.</div></div>
+    <div class="stat"><div class="label">Urgency watch</div><div class="num" id="urg">—</div><div class="desc">Requests currently flagged high priority by the urgency detector.</div></div>
+    <div class="stat"><div class="label">Mentor pool</div><div class="num" id="mentors">—</div><div class="desc">Trusted helpers with strong response history and contribution signals.</div></div>
+  </div>
+  <section class="card" style="margin-top:24px">
+    <span class="eyebrow">AI RECOMMENDATIONS</span>
+    <h2 class="display-sm" style="margin-top:10px">Requests needing attention</h2>
+    <div id="recs" style="margin-top:18px;display:grid;gap:12px"></div>
+  </section>
+</main>
+<div id="footer-slot"></div>
+<script src="../shared/store.js"></script><script src="script.js"></script>
+</body></html>
